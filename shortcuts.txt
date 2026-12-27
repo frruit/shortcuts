@@ -33,8 +33,8 @@ terminal	Ctrl+Shift+W	Close tab
 terminal	Ctrl+Shift+N	New window
 terminal	Ctrl+Tab / Ctrl+Shift+Tab	Next / previous tab
 terminal	Alt+1..9	Go to tab 1..9
-terminal	Ctrl+Shift+R	Split vertically
-terminal	Ctrl+Shift+D	Split horizontally
+terminal	Ctrl+Alt+R	Split vertically
+terminal	Ctrl+Alt+D	Split horizontally
 terminal	Ctrl+Shift+X	Maximize split / restore
 terminal	Ctrl+Alt+Arrows	Move between splits
 terminal	Ctrl+= / Ctrl+- / Ctrl+0	Zoom in / out / reset
