@@ -6,9 +6,9 @@ start typing to filter it.
 
 ```
 Shortcuts> screen
-  screen   Ctrl+A D    Abkoppeln (Sitzung läuft weiter)
-  screen   Ctrl+A C    Neues Fenster
-  screen   Ctrl+A "    Fensterliste
+  screen   Ctrl+A D    Detach (session keeps running)
+  screen   Ctrl+A C    New window
+  screen   Ctrl+A "    Window list
   ...
 ```
 
@@ -19,6 +19,40 @@ Shortcuts> screen
 - `shortcuts -e` opens the list in your editor (`$VISUAL`, `$EDITOR`, otherwise `nano`/`vi`).
 - `keys` is a short alias that does the same as `shortcuts`.
 - **F1** opens the cheat sheet anywhere in the shell, vi mode included.
+
+## My environment
+
+This project is part of the setup I use on all my machines. The bundled shortcut list
+is written for exactly this environment:
+
+| Part | What I use |
+|---|---|
+| Distributions | [Pop!_OS](https://system76.com/pop/) and [CachyOS](https://cachyos.org) |
+| Desktop | [COSMIC](https://system76.com/cosmic) (tiling, workspaces, `Super` shortcuts) |
+| Terminal | COSMIC Terminal (tabs, splits) |
+| Shell | [fish](https://fishshell.com) with [fisher](https://github.com/jorgebucaran/fisher), the [tide](https://github.com/IlanCosman/tide) prompt and [fzf.fish](https://github.com/PatrickF1/fzf.fish) |
+| CLI tools on every machine | [fzf](https://github.com/junegunn/fzf), [bat](https://github.com/sharkdp/bat), [fd](https://github.com/sharkdp/fd), [screen](https://www.gnu.org/software/screen/), [dysk](https://github.com/Canop/dysk) |
+
+Setting up a new machine:
+
+```fish
+# Pop!_OS
+sudo apt install fish fzf bat fd-find screen dysk git
+mkdir -p ~/.local/bin
+ln -s /usr/bin/batcat ~/.local/bin/bat    # Debian/Ubuntu ship bat as batcat
+ln -s /usr/bin/fdfind ~/.local/bin/fd     # ... and fd as fdfind
+
+# CachyOS
+sudo pacman -S fish fzf bat fd screen dysk git
+
+# Both: make fish the login shell, then install the fish plugins
+chsh -s (command -v fish)
+curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source \
+    && fisher install jorgebucaran/fisher ilancosman/tide@v6 patrickf1/fzf.fish
+```
+
+The `fzf` entries in the list (`Ctrl+R`, `Ctrl+Alt+F`, …) come from fzf.fish, the `desktop`
+and `terminal` entries from COSMIC. On another setup, just edit the list (`shortcuts -e`).
 
 ## Requirements
 
@@ -75,8 +109,8 @@ One shortcut per line, three columns separated by **real tabs** (not spaces):
 Area<TAB>Key<TAB>Description
 ```
 
-Blank lines and lines starting with `#` are ignored. The bundled list (descriptions in German)
-covers fzf, fish, the terminal, the desktop (Pop!_OS / COSMIC) and screen. Adapt it to your machines.
+Blank lines and lines starting with `#` are ignored. The bundled list covers fzf, fish,
+the terminal and desktop (COSMIC) and screen, see [My environment](#my-environment).
 
 To use a different file, set `SHORTCUTS_FILE`:
 

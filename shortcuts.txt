@@ -1,83 +1,83 @@
 # Format: Area<TAB>Key<TAB>Description   (lines starting with # are ignored)
-fzf	Ctrl+R	Befehlsverlauf durchsuchen
-fzf	Ctrl+Alt+F	Dateien suchen (mit Vorschau, Tab = mehrere)
-fzf	Ctrl+V	Variablen anzeigen
-fzf	Ctrl+Alt+L	Git-Log (nur im Git-Ordner)
-fzf	Ctrl+Alt+S	Git-Status (nur im Git-Ordner)
-fzf	Ctrl+Alt+P	Prozesse (PID einfügen, z.B. nach kill)
-fzf	Shift+Pfeil hoch/runter	Vorschau rechts scrollen (oder Mausrad)
-fzf	Tab	Mehrere Einträge markieren
-fzf	Esc	fzf-Ansicht abbrechen
-fish	Pfeil rechts / Ctrl+F	Grauen Vorschlag übernehmen
-fish	Alt+Pfeil rechts	Nur ein Wort vom Vorschlag übernehmen
-fish	Tab	Autovervollständigung
-fish	Alt+Pfeil hoch	Verlauf nach aktuellem Wort durchsuchen
-fish	Ctrl+A / Ctrl+E	Zeilenanfang / Zeilenende
-fish	Ctrl+W	Wort links löschen
-fish	Ctrl+U	Bis Zeilenanfang löschen
-fish	Ctrl+K	Bis Zeilenende löschen
-fish	Ctrl+C	Befehl abbrechen / Zeile verwerfen
-fish	Ctrl+L	Bildschirm leeren
-fish	Alt+L	Inhalt des Ordners unter dem Cursor anzeigen
-fish	Alt+H	Manpage zum aktuellen Befehl
-fish	Alt+E	Befehlszeile im Editor bearbeiten
-fish	Alt+S	sudo vor den Befehl setzen
-fish	Alt+P	"| less" an Befehl anhängen
-fish	exec fish	fish neu laden (nach Config-Änderung)
-fish	shortcuts / keys / F1	Diese Hilfe (shortcuts -e = Liste bearbeiten)
-terminal	Ctrl+Shift+C	Kopieren
-terminal	Ctrl+Shift+V	Einfügen
-terminal	Ctrl+Shift+F	Suchen
-terminal	Ctrl+Shift+T	Neuer Tab
-terminal	Ctrl+Shift+W	Tab schließen
-terminal	Ctrl+Shift+N	Neues Fenster
-terminal	Ctrl+Tab / Ctrl+Shift+Tab	Nächster / vorheriger Tab
-terminal	Alt+1..9	Zu Tab 1..9 springen
-terminal	Ctrl+Shift+R	Fenster vertikal teilen (Split)
-terminal	Ctrl+Shift+D	Fenster horizontal teilen (Split)
-terminal	Ctrl+Shift+X	Split maximieren / zurück
-terminal	Ctrl+Alt+Pfeile	Zwischen Splits wechseln
-terminal	Ctrl+= / Ctrl+- / Ctrl+0	Zoom größer / kleiner / zurücksetzen
-terminal	F11	Vollbild
-desktop	Super	Launcher (Apps suchen)
-desktop	Super+A	App-Bibliothek
-desktop	Super+W	Arbeitsflächen-Übersicht
-desktop	Super+T	Terminal öffnen
-desktop	Super+F	Persönlicher Ordner
+fzf	Ctrl+R	Search command history
+fzf	Ctrl+Alt+F	Search files (with preview, Tab = select several)
+fzf	Ctrl+V	Show variables
+fzf	Ctrl+Alt+L	Git log (inside a git repo only)
+fzf	Ctrl+Alt+S	Git status (inside a git repo only)
+fzf	Ctrl+Alt+P	Processes (insert PID, e.g. after kill)
+fzf	Shift+Arrow up/down	Scroll the preview on the right (or mouse wheel)
+fzf	Tab	Select several entries
+fzf	Esc	Cancel the fzf view
+fish	Arrow right / Ctrl+F	Accept the grey suggestion
+fish	Alt+Arrow right	Accept one word of the suggestion
+fish	Tab	Autocomplete
+fish	Alt+Arrow up	Search history for the current word
+fish	Ctrl+A / Ctrl+E	Start / end of line
+fish	Ctrl+W	Delete word to the left
+fish	Ctrl+U	Delete to start of line
+fish	Ctrl+K	Delete to end of line
+fish	Ctrl+C	Cancel command / discard line
+fish	Ctrl+L	Clear the screen
+fish	Alt+L	List the directory under the cursor
+fish	Alt+H	Man page for the current command
+fish	Alt+E	Edit the command line in your editor
+fish	Alt+S	Prepend sudo to the command
+fish	Alt+P	Append "| less" to the command
+fish	exec fish	Reload fish (after config changes)
+fish	shortcuts / keys / F1	This cheat sheet (shortcuts -e = edit the list)
+terminal	Ctrl+Shift+C	Copy
+terminal	Ctrl+Shift+V	Paste
+terminal	Ctrl+Shift+F	Find
+terminal	Ctrl+Shift+T	New tab
+terminal	Ctrl+Shift+W	Close tab
+terminal	Ctrl+Shift+N	New window
+terminal	Ctrl+Tab / Ctrl+Shift+Tab	Next / previous tab
+terminal	Alt+1..9	Go to tab 1..9
+terminal	Ctrl+Shift+R	Split vertically
+terminal	Ctrl+Shift+D	Split horizontally
+terminal	Ctrl+Shift+X	Maximize split / restore
+terminal	Ctrl+Alt+Arrows	Move between splits
+terminal	Ctrl+= / Ctrl+- / Ctrl+0	Zoom in / out / reset
+terminal	F11	Fullscreen
+desktop	Super	Launcher (search apps)
+desktop	Super+A	App library
+desktop	Super+W	Workspaces overview
+desktop	Super+T	Open terminal
+desktop	Super+F	Home folder
 desktop	Super+B	Browser
-desktop	Super+Q / Alt+F4	Fenster schließen
-desktop	Super+M	Maximieren
-desktop	Super+F11	Vollbild
-desktop	Super+Pfeile (oder H/J/K/L)	Fokus auf Nachbarfenster
-desktop	Super+Shift+Pfeile	Fenster verschieben
-desktop	Super+Y	Kacheln (Tiling) an/aus
-desktop	Super+G	Fenster schwebend/gekachelt
-desktop	Super+O	Kachel-Ausrichtung wechseln
-desktop	Super+S	Fenster stapeln (Tabs)
-desktop	Super+X	Fenster tauschen
-desktop	Super+R / Super+Shift+R	Größe ändern (größer / kleiner)
-desktop	Super+1..9	Zu Arbeitsfläche 1..9
-desktop	Super+Shift+1..9	Fenster auf Arbeitsfläche 1..9
-desktop	Super+Ctrl+Pfeile	Vorherige / nächste Arbeitsfläche
-desktop	Super+Alt+Pfeile	Zum anderen Monitor wechseln
-desktop	Super+Shift+Alt+Pfeile	Fenster auf anderen Monitor
-desktop	Alt+Tab / Super+Tab	Fensterwechsler
-desktop	Super+Leertaste	Tastaturlayout wechseln
-desktop	Super+Esc	Bildschirm sperren
-desktop	Super+Shift+Esc	Abmelden
-desktop	Druck	Screenshot
-screen	screen -S name	Neue Sitzung mit Namen starten
-screen	screen -ls	Sitzungen auflisten
-screen	screen -r name	Wieder mit Sitzung verbinden
-screen	Ctrl+A D	Abkoppeln (Sitzung läuft weiter)
-screen	Ctrl+A C	Neues Fenster
-screen	Ctrl+A N / Ctrl+A P	Nächstes / vorheriges Fenster
-screen	Ctrl+A 0..9	Zu Fenster 0..9
-screen	Ctrl+A "	Fensterliste
-screen	Ctrl+A A	Fenster umbenennen
-screen	Ctrl+A S / Ctrl+A |	Horizontal / vertikal teilen
-screen	Ctrl+A Tab	Zwischen Teilen wechseln
-screen	Ctrl+A X	Aktuellen Teil schließen
-screen	Ctrl+A [	Scroll-/Kopiermodus (Esc beendet)
-screen	Ctrl+A K	Fenster beenden
-screen	Ctrl+A ?	Hilfe von screen
+desktop	Super+Q / Alt+F4	Close window
+desktop	Super+M	Maximize
+desktop	Super+F11	Fullscreen
+desktop	Super+Arrows (or H/J/K/L)	Focus neighbouring window
+desktop	Super+Shift+Arrows	Move window
+desktop	Super+Y	Toggle tiling
+desktop	Super+G	Toggle window floating / tiled
+desktop	Super+O	Change tiling orientation
+desktop	Super+S	Stack windows (tabs)
+desktop	Super+X	Swap windows
+desktop	Super+R / Super+Shift+R	Resize (grow / shrink)
+desktop	Super+1..9	Go to workspace 1..9
+desktop	Super+Shift+1..9	Move window to workspace 1..9
+desktop	Super+Ctrl+Arrows	Previous / next workspace
+desktop	Super+Alt+Arrows	Switch to the other monitor
+desktop	Super+Shift+Alt+Arrows	Move window to the other monitor
+desktop	Alt+Tab / Super+Tab	Window switcher
+desktop	Super+Space	Switch keyboard layout
+desktop	Super+Esc	Lock screen
+desktop	Super+Shift+Esc	Log out
+desktop	Print	Screenshot
+screen	screen -S name	Start a new named session
+screen	screen -ls	List sessions
+screen	screen -r name	Reattach to a session
+screen	Ctrl+A D	Detach (session keeps running)
+screen	Ctrl+A C	New window
+screen	Ctrl+A N / Ctrl+A P	Next / previous window
+screen	Ctrl+A 0..9	Go to window 0..9
+screen	Ctrl+A "	Window list
+screen	Ctrl+A A	Rename window
+screen	Ctrl+A S / Ctrl+A |	Split horizontally / vertically
+screen	Ctrl+A Tab	Switch between splits
+screen	Ctrl+A X	Close the current split
+screen	Ctrl+A [	Scroll / copy mode (Esc exits)
+screen	Ctrl+A K	Kill window
+screen	Ctrl+A ?	screen help
