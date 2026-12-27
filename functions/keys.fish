@@ -1,3 +1,3 @@
-function keys --wraps shortcuts --description 'Kurzform von shortcuts'
+function keys --wraps shortcuts --description 'Short alias for shortcuts'
     shortcuts $argv
 end

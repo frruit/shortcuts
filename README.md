@@ -1,33 +1,33 @@
 # shortcuts
 
-Ein Spickzettel für Tastenkürzel in der [fish](https://fishshell.com)-Shell.
-`shortcuts` zeigt deine Liste mit Tastenkürzeln in [fzf](https://github.com/junegunn/fzf) an.
-Beim Tippen wird die Liste gefiltert.
+A keyboard shortcut cheat sheet for the [fish](https://fishshell.com) shell.
+`shortcuts` shows your personal list of shortcuts in [fzf](https://github.com/junegunn/fzf);
+start typing to filter it.
 
 ```
-Tastenkürzel> screen
+Shortcuts> screen
   screen   Ctrl+A D    Abkoppeln (Sitzung läuft weiter)
   screen   Ctrl+A C    Neues Fenster
   screen   Ctrl+A "    Fensterliste
   ...
 ```
 
-## Funktionen
+## Features
 
-- `shortcuts` zeigt alle Einträge. Tippen filtert, Esc oder Enter schließt.
-- `shortcuts screen` öffnet die Liste schon nach „screen“ gefiltert.
-- `shortcuts -e` öffnet die Liste im Editor (`$VISUAL`, `$EDITOR`, sonst `nano`/`vi`).
-- `keys` ist eine Kurzform und macht dasselbe wie `shortcuts`.
-- Die Taste **F1** öffnet den Spickzettel überall in der Shell, auch im vi-Modus.
+- `shortcuts` shows all entries. Type to filter, Esc or Enter closes.
+- `shortcuts screen` opens the list pre-filtered for "screen".
+- `shortcuts -e` opens the list in your editor (`$VISUAL`, `$EDITOR`, otherwise `nano`/`vi`).
+- `keys` is a short alias that does the same as `shortcuts`.
+- **F1** opens the cheat sheet anywhere in the shell, vi mode included.
 
-## Voraussetzungen
+## Requirements
 
-| Was | Wofür | Installation |
+| What | Why | Install |
 |---|---|---|
-| **fish** 3.0 oder neuer (getestet mit 4.2) | die Shell selbst | `sudo apt install fish` · `brew install fish` |
-| **fzf** 0.20 oder neuer | Anzeige und Filter | `sudo apt install fzf` · `brew install fzf` |
-| **column** | richtet die Spalten aus | Linux: Paket `bsdextrautils` bzw. `util-linux` (meist schon da) · macOS: vorinstalliert |
-| **git** | zum Klonen und Aktualisieren | `sudo apt install git` · `brew install git` |
+| **fish** 3.0 or newer (tested with 4.2) | the shell itself | `sudo apt install fish` · `sudo pacman -S fish` · `brew install fish` |
+| **fzf** 0.20 or newer | display and filtering | `sudo apt install fzf` · `sudo pacman -S fzf` · `brew install fzf` |
+| **column** | aligns the columns | Linux: package `bsdextrautils` or `util-linux` (usually preinstalled) · macOS: preinstalled |
+| **git** | cloning and updating | `sudo apt install git` · `sudo pacman -S git` · `brew install git` |
 
 ## Installation
 
@@ -38,53 +38,52 @@ cd ~/projects/shortcuts
 exec fish
 ```
 
-Das Installationsskript legt Symlinks in deiner fish-Konfiguration an (`~/.config/fish`):
+The installer creates symlinks in your fish configuration (`~/.config/fish`):
 
 ```
-functions/shortcuts.fish   -> Repo
-functions/keys.fish        -> Repo
-conf.d/shortcuts.fish      -> Repo   (Taste F1)
-shortcuts.txt              -> Repo   (die Liste)
+functions/shortcuts.fish   -> repo
+functions/keys.fish        -> repo
+conf.d/shortcuts.fish      -> repo   (F1 key binding)
+shortcuts.txt              -> repo   (the list)
 ```
 
-Wenn dort schon gleichnamige Dateien liegen, werden sie vorher als `*.bak` gesichert.
+Existing files with the same names are backed up as `*.bak` first.
 
-### Varianten
+### Options
 
 ```fish
-./install.fish --copy        # kopieren statt verlinken, danach ist das Repo nicht mehr nötig
-./install.fish --uninstall   # wieder entfernen
+./install.fish --copy        # copy instead of symlink; the repo is no longer needed afterwards
+./install.fish --uninstall   # remove everything again
 ```
 
-## Aktualisieren und auf mehreren Rechnern abgleichen
+## Updating and syncing between machines
 
-Bei der Symlink-Installation (Standard) bearbeitest du mit `shortcuts -e` direkt
-die `shortcuts.txt` im Repo. So bringst du eine Änderung auf deine anderen Rechner:
+With the default symlink installation, `shortcuts -e` edits `shortcuts.txt` inside the repo.
+To bring a change to your other machines:
 
 ```fish
 cd ~/projects/shortcuts
-git commit -am "Neue Tastenkürzel" && git push   # auf dem Rechner mit der Änderung
-git pull                                         # auf den anderen Rechnern
+git commit -am "Add new shortcuts" && git push   # on the machine with the change
+git pull                                         # on every other machine
 ```
 
-## Format der Liste
+## List format
 
-Eine Zeile pro Kürzel mit drei Spalten, getrennt durch **echte Tabs** (keine Leerzeichen):
+One shortcut per line, three columns separated by **real tabs** (not spaces):
 
 ```
-Bereich<TAB>Taste<TAB>Beschreibung
+Area<TAB>Key<TAB>Description
 ```
 
-Leerzeilen und Zeilen, die mit `#` beginnen, werden übersprungen. Die mitgelieferte Liste
-enthält Kürzel für fzf, fish, das Terminal, den Desktop (Pop!_OS / COSMIC) und screen.
-Passe sie einfach an deine Rechner an.
+Blank lines and lines starting with `#` are ignored. The bundled list (descriptions in German)
+covers fzf, fish, the terminal, the desktop (Pop!_OS / COSMIC) and screen. Adapt it to your machines.
 
-Wenn du eine andere Datei verwenden willst, setzt du `SHORTCUTS_FILE`:
+To use a different file, set `SHORTCUTS_FILE`:
 
 ```fish
-set -Ux SHORTCUTS_FILE ~/Dokumente/meine-kuerzel.txt
+set -Ux SHORTCUTS_FILE ~/Documents/my-shortcuts.txt
 ```
 
-## Lizenz
+## License
 
 [MIT](LICENSE)

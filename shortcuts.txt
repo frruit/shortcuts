@@ -1,4 +1,4 @@
-# Format: Bereich<TAB>Taste<TAB>Beschreibung   (Zeilen mit # werden ignoriert)
+# Format: Area<TAB>Key<TAB>Description   (lines starting with # are ignored)
 fzf	Ctrl+R	Befehlsverlauf durchsuchen
 fzf	Ctrl+Alt+F	Dateien suchen (mit Vorschau, Tab = mehrere)
 fzf	Ctrl+V	Variablen anzeigen
