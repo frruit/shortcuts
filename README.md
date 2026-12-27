@@ -32,7 +32,7 @@ Tastenkürzel> screen
 ## Installation
 
 ```fish
-git clone https://github.com/frruit/shortscuts.git ~/projects/shortcuts
+git clone https://github.com/frruit/shortcuts.git ~/projects/shortcuts
 cd ~/projects/shortcuts
 ./install.fish
 exec fish
